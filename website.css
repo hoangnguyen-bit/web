@@ -292,14 +292,13 @@ footer p{
     padding: 6px 10px;
   }
 
-  .about-text {
-    font-size: 13px;
-    margin-top: 40px;
-  }
-  .about-ending {
-    font-size: 15px;
-    margin-top: 120px;
-  }
+.about-text, .about-ending {
+        text-align: left;
+        max-width: 90%; 
+        margin-left: auto !important;
+        margin-right: auto !important;
+        font-size: 14px;
+}
 
   
   .content h2 {
@@ -317,6 +316,7 @@ footer p{
     margin-top: 20px;
   }
 }
+
 
 
 
