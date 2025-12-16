@@ -292,15 +292,29 @@ footer p{
     padding: 6px 10px;
   }
 
-.about-text, .about-ending {
-        text-align: left;
-        max-width: 90%; 
-        margin-left: auto !important;
-        margin-right: auto !important;
-        font-size: 14px;
-}
+@media (max-width: 768px) {
+  .about-text {
+    font-size: 15px;
+    margin-top: 32px;
+    line-height: 1.7;
+    opacity: 0.9;
+    white-space: pre-line;
+  }
 
-  
+  .about-ending {
+    font-size: 16px;
+    margin-top: 70px;
+    padding: 20px 14px;
+    line-height: 1.6;
+    letter-spacing: -0.1px;
+    text-align: center;
+  }
+
+  .about-text br,
+  .about-ending br {
+    display: none;
+  }
+
   .content h2 {
     font-size: 20px;
   }
@@ -316,6 +330,7 @@ footer p{
     margin-top: 20px;
   }
 }
+
 
 
 
